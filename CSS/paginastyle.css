@@ -1,0 +1,22 @@
+body{
+    background-color: #000000;
+    color: #ffffff;
+}
+
+h3{
+    color: #FF0000;
+}
+
+.navar-malo {
+    background-color: #FF0000;
+}
+
+.navar-malo .navbar-brand, .navar-malo .nav-link{
+    color: #000000;
+    font-weight: bold;
+}
+
+.fondo-formulario{
+    background-color: #1a1a1a;
+    border: 2px solid #FF0000;
+}

@@ -1,0 +1,47 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+h3{
+    color: #fff200;
+    text-align: center;
+}
+
+#carouselExampleFade .carousel-item img {
+    height: 500px;
+    object-fit: contain;
+}
+
+.navar-bueno {
+    background-color: #fff200;
+}
+
+.navar-bueno .navbar-brand, .navar-bueno .nav-link{
+    color: #000000;
+    font-weight: bold;
+}
+
+.img-diversion {
+    width: 55%;
+    margin: 0 auto;
+}
+
+.lista-beneficios {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.lista-beneficios li {
+    position: relative;
+    padding-left: 30px;
+}
+
+.lista-beneficios li::before {
+    content: "✓";
+    color: #fff200;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+    font-size: 1.2em;
+}
